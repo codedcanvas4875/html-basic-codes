@@ -1,0 +1,48 @@
+git remote add origin https://github.com/codedcanvas4875/html-basic-codes.git
+git branch -M main
+git push -u origin main
+
+<body>
+  <h1>Olivia Dean</h1>
+  <h2>The Art of Loving 🫶</h2>
+
+  <img src="https://th.bing.com/th/id/OIP.Keh4PDs_NmbQMGOarA0JAgHaFJ?w=254&h=180&c=7&r=0&o=7&dpr=1.2&pid=1.7&rm=3" alt="Olivia Dean Album Cover">
+
+  <p>
+    <b>Olivia Dean is Bringing Soul to Gen Z</b>
+    <br><br>
+    Olivia Dean's music is a blend of neo-soul, R&B, jazz, and pop, with a focus on romantic and heartbreak themes.
+    Her latest album, <b>"The Art of Loving,"</b> is a testament to her ability to connect with a new generation of listeners. 
+    Dean's artistry is characterized by her <u>human approach to music</u>, 
+    which resonates with fans and has positioned her for a <b>potential global breakthrough.</b>
+  </p>
+
+  <p>
+    Tune in: <a href="https://www.discogs.com/master/3984037-Olivia-Dean-The-Art-of-Loving">Disc</a>
+  </p>
+
+  <h3>Tracklist</h3>
+  <ul>
+    <li>The Art of Loving (Intro)</li>
+    <li>Nice to Each Other</li>
+    <li>Lady Lady</li>
+    <li>Close Up</li>
+    <li>So Easy (To Fall in Love)</li>
+    <li>Let Alone the One You Love</li>
+    <li>Man I Need</li>
+    <li>Something Inbetween</li>
+    <li>Loud</li>
+    <li>Baby Steps</li>
+    <li>A Couple Minutes</li>
+    <li>I've Seen It</li>
+  </ul>
+
+  <h3>Top Tracks:</h3>
+  <ol>
+    <li>Man I Need</li>
+    <li>So Easy (To Fall in Love)</li>
+    <li>A Couple Minutes</li>
+    <li>Nice to Each Other</li>
+    <li>I've Seen It</li>
+  </ol>
+</body>
